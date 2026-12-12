@@ -46,7 +46,7 @@
 </p>
 
 <p>
-  <strong>Models:</strong> ChatGPT 6.1 Sol (2026), Claude Sonnet 4.6 (2026)
+  <strong>Models:</strong> Claude Sonnet 4.6 (2026), ChatGPT 6.1 Sol (2026)
 </p>
 
 <p>
